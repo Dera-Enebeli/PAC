@@ -37,7 +37,9 @@ export default function Navigation() {
             alt="PAC - Pentecost Art Club"
             width={60}
             height={60}
-            className="w-12 h-12 sm:w-14 sm:h-14 object-contain"
+            className={`w-12 h-12 sm:w-14 sm:h-14 object-contain rounded-lg transition-all duration-300 ${
+              isScrolled ? 'brightness-100' : 'brightness-90 drop-shadow-[0_0_8px_rgba(255,179,71,0.3)]'
+            }`}
           />
         </motion.a>
 

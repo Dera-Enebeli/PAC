@@ -1,6 +1,6 @@
 'use client';
 
-
+import Image from 'next/image';
 
 export default function Footer() {
   return (
@@ -8,7 +8,14 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto">
         <div className="grid md:grid-cols-4 gap-12 mb-12">
           <div className="md:col-span-2">
-            <h3 className="font-playfair text-3xl font-bold mb-4">PAC</h3>
+            <div className="relative w-20 h-20 mb-4">
+              <Image
+                src="/images/PAC-logo.jpeg"
+                alt="PAC - Pentecost Art Club"
+                fill
+                className="object-contain"
+              />
+            </div>
             <p className="text-pac-gray max-w-md">
               Pentecost Art Club - A modern creative art collective that communicates 
               culture, humor, and social commentary through digital art.
