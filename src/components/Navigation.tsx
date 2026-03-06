@@ -1,6 +1,7 @@
 'use client';
 
 import { motion, useScroll, useMotionValueEvent } from 'framer-motion';
+import Image from 'next/image';
 import { useState } from 'react';
 
 const navItems = ['Philosophy', 'Series', 'Process', 'Featured', 'Community'];
@@ -28,10 +29,16 @@ export default function Navigation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-20 flex items-center justify-between">
         <motion.a
           href="#"
-          className="font-playfair text-xl sm:text-2xl font-bold tracking-wider z-50"
+          className="z-50"
           whileHover={{ scale: 1.05 }}
         >
-          PAC
+          <Image
+            src="/images/PAC-logo.jpeg"
+            alt="PAC - Pentecost Art Club"
+            width={60}
+            height={60}
+            className="w-12 h-12 sm:w-14 sm:h-14 object-contain"
+          />
         </motion.a>
 
         <div className="hidden lg:flex items-center gap-8">
